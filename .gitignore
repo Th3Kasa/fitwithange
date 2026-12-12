@@ -9,10 +9,10 @@
 .claude/
 
 # Python scraper environment
-scraper/venv/
-scraper/__pycache__/
-scraper/*.pyc
-scraper/output/
+_tools/instagram-sync/venv/
+_tools/instagram-sync/__pycache__/
+_tools/instagram-sync/*.pyc
+_tools/instagram-sync/output/
 
 # OS
 .DS_Store

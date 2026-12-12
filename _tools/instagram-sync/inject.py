@@ -2,11 +2,11 @@
 inject.py — Injects Instagram-sourced assets and data into the FitWithAnge website.
 
 Actions:
-  1. Copies profile_pic.jpg → ../assets/img/angelina.jpg
-  2. Copies top-12 engaging post images → ../assets/img/gallery/g1.jpg … g12.jpg
-  3. Generates ../assets/data/instagram.json (latest 12 posts feed)
-  4. Writes ../REPLACEMENTS.md — find-and-replace guide for HTML tokens
-  5. With --apply: performs safe token replacements across ../*.html
+  1. Copies profile_pic.jpg → ../../site/assets/img/angelina.jpg
+  2. Copies top-12 engaging post images → ../../site/assets/img/gallery/g1.jpg … g12.jpg
+  3. Generates ../../site/assets/data/instagram.json (latest 12 posts feed)
+  4. Writes ../../site/REPLACEMENTS.md — find-and-replace guide for HTML tokens
+  5. With --apply: performs safe token replacements across ../../site/*.html
 
 Run after analyze.py:
     python inject.py [--output-dir ./output] [--apply]
@@ -421,8 +421,8 @@ def parse_args() -> argparse.Namespace:
         help="Apply safe token replacements across website HTML files",
     )
     parser.add_argument(
-        "--website-dir", default="..",
-        help="Path to website root directory (default: ..)",
+        "--website-dir", default="../../site",
+        help="Path to website root directory (default: ../../site)",
     )
     return parser.parse_args()
 

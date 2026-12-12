@@ -76,7 +76,7 @@ cat <<EOF
 ============================================================
  PIPELINE COMPLETE
 ============================================================
- Review:  ../REPLACEMENTS.md
+ Review:  ../../site/REPLACEMENTS.md
  Then run: python inject.py --apply  (when ready)
 ============================================================
 EOF
