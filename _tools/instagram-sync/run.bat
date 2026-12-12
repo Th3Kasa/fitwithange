@@ -83,7 +83,7 @@ echo.
 echo ============================================================
 echo  PIPELINE COMPLETE
 echo ============================================================
-echo  Review:  ..\REPLACEMENTS.md
+echo  Review:  ..\..\site\REPLACEMENTS.md
 echo  Then run: python inject.py --apply  (when ready)
 echo ============================================================
 echo.

@@ -27,7 +27,7 @@
 **Requirements:** Python 3.10 or newer.
 
 ```bash
-# From inside the scraper/ folder:
+# From inside the _tools/instagram-sync/ folder:
 pip install -r requirements.txt
 ```
 
@@ -81,7 +81,7 @@ You will be prompted for a password (not echoed). The session is saved to
 1. python scrape.py          # collect raw data
 2. python analyze.py         # derive insights
 3. python inject.py          # copy assets + generate REPLACEMENTS.md
-4. Review ../REPLACEMENTS.md # check every suggestion manually
+4. Review ../../site/REPLACEMENTS.md # check every suggestion manually
 5. python inject.py --apply  # (optional) auto-replace safe HTML tokens
 ```
 
@@ -136,7 +136,7 @@ output/
     └── <shortcode>.json
 ```
 
-After `inject.py` runs, the website directory gains:
+After `inject.py` runs, the website directory (`site/`) gains:
 
 ```
 assets/
@@ -176,7 +176,7 @@ want the 12-post grid to appear. It reads `assets/data/instagram.json`
 
 ## REPLACEMENTS.md guide
 
-After running `inject.py`, open `../REPLACEMENTS.md`. It maps every
+After running `inject.py`, open `../../site/REPLACEMENTS.md`. It maps every
 `[REPLACE: ...]` placeholder in the HTML to a suggested value sourced from
 the Instagram data. Tokens marked **✅** are safe for auto-apply;
 tokens marked **⚠️** need your manual review first.

@@ -266,7 +266,7 @@
     signIn: function (email, password) {
       return (async function () {
         if (!fwa.isConfigured()) {
-          return { user: null, error: 'Backend not configured. See SETUP.md.' };
+          return { user: null, error: 'Backend not configured. See docs/SETUP.md.' };
         }
         try {
           var client = await getClient();

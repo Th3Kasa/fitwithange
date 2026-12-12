@@ -22,18 +22,24 @@ Live site: https://fitwithange.vercel.app
 ## Project structure
 
 ```
-*.html       Site pages (index, about, services, gallery, contact, enquire, admin)
-css/         Stylesheet
-js/          Page scripts (main, admin, Supabase client, sanitising, motion effects)
-assets/      Images and data
-supabase/    schema.sql and migrations
-scraper/     Python Instagram export toolkit (has its own README)
+site/                 Everything the browser loads (served as the site root)
+  *.html              Pages (index, about, services, gallery, contact, enquire, admin)
+  css/                Stylesheet
+  js/                 Page scripts (main, admin, Supabase client, sanitising, motion effects)
+  assets/             Images
+  robots.txt, sitemap.xml, manifest.json
+docs/SETUP.md         Setup guide for the Supabase backend
+supabase/             schema.sql and migrations
+_tools/instagram-sync/ Python Instagram export pipeline (scrape, analyze, inject; has its own README)
+_templates/           instagram-feed.html preview widget
+_shared/              page-partials.md, shared page markup
+_archive/             Dead material, never loaded
 ```
 
 ## Running locally
 
-The site is static, so there is nothing to install. Open `index.html` in a browser, or serve the folder with any static file server.
+The site is static, so there is nothing to install. Open `site/index.html` in a browser, or serve the folder with any static file server.
 
-The enquiry and admin features need a Supabase project. Setup steps are in `SETUP.md`.
+The enquiry and admin features need a Supabase project. Setup steps are in `docs/SETUP.md`.
 
 Built by Basem Morkos for Angelina Farag / Fit With Ange as a client project.
